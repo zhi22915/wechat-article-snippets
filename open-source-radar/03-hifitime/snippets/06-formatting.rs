@@ -1,0 +1,10 @@
+use hifitime::efmt::consts::{ISO8601, RFC2822, RFC3339};
+use hifitime::prelude::*;
+let epoch = Epoch::from_gregorian_utc(2000, 2, 29, 14, 57, 29, 37);
+assert_eq!(format!("{epoch}"), "2000-02-29T14:57:29.000000037 UTC");
+let fmt = Formatter::new(epoch, RFC2822);
+assert_eq!(format!("{fmt}"), format!("Tue, 29 Feb 2000 14:57:29"));
+let fmt = Formatter::new(epoch, ISO8601);
+assert_eq!(format!("{fmt}"), format!("2000-02-29T14:57:29.000000037 UTC"));
+let fmt = Formatter::new(epoch, RFC3339);
+assert_eq!(format!("{fmt}"), format!("2000-02-29T14:57:29.000000037+00:00"));

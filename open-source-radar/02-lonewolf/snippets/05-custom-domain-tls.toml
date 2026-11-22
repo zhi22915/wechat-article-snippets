@@ -1,0 +1,6 @@
+[hosts."example.com".tls]
+certificate_chain_path = "./certs/example.com.crt"
+private_key_path = "./certs/example.com.key"
+
+[[c2s.listeners]]
+address = "0.0.0.0:5222"
