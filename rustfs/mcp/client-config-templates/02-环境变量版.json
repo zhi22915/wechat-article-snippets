@@ -1,0 +1,14 @@
+{
+  "_comment": "环境变量版（推荐）：密钥放在 env 块里，不落到命令行参数。若客户端支持从系统密钥环或 IAM 角色取凭证，可去掉 env 块只留 command。",
+  "mcpServers": {
+    "rustfs-mcp": {
+      "command": "/path/to/rustfs-mcp",
+      "env": {
+        "AWS_ENDPOINT_URL": "your_url",
+        "AWS_ACCESS_KEY_ID": "your_access_key",
+        "AWS_SECRET_ACCESS_KEY": "your_secret_key",
+        "AWS_REGION": "us-east-1"
+      }
+    }
+  }
+}

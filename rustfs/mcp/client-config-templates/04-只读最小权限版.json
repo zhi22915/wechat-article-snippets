@@ -1,0 +1,26 @@
+{
+  "_comment": "只读最小权限版：日常只查不写时用，配合只授予 s3:ListBucket / s3:GetObject / s3:HeadObject 的 IAM 策略。凭证用占位符，请替换为只读专用账号。需要写入或删除时再切换到带写权限的配置，用完收回。",
+  "mcpServers": {
+    "rustfs-mcp-readonly": {
+      "command": "/path/to/rustfs-mcp",
+      "env": {
+        "AWS_ENDPOINT_URL": "your_url",
+        "AWS_ACCESS_KEY_ID": "your_readonly_access_key",
+        "AWS_SECRET_ACCESS_KEY": "your_readonly_secret_key",
+        "AWS_REGION": "us-east-1"
+      }
+    }
+  },
+  "_iam_policy_hint": {
+    "Effect": "Allow",
+    "Action": [
+      "s3:ListBucket",
+      "s3:GetObject",
+      "s3:HeadObject"
+    ],
+    "Resource": [
+      "arn:aws:s3:::your-bucket",
+      "arn:aws:s3:::your-bucket/*"
+    ]
+  }
+}
