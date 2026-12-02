@@ -1,0 +1,2 @@
+File::drop     忽略 close 时的错误
+BufWriter::drop 忽略 flush_buf 的错误，源码里是 let _r = self.flush_buf()

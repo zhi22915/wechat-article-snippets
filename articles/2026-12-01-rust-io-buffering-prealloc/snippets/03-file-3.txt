@@ -1,0 +1,3 @@
+Files are automatically closed when they go out of scope.
+Errors detected on closing are ignored by the implementation of Drop.
+Use the method sync_all if these errors must be manually handled.

@@ -1,0 +1,1 @@
+MiMalloc::collect(force: bool);

@@ -1,0 +1,2 @@
+[dependencies]
+rustfs-mimalloc = { version = "0.7.4", features = ["no_profile"] }

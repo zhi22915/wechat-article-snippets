@@ -1,0 +1,1 @@
+MiMalloc::arenas_purge();

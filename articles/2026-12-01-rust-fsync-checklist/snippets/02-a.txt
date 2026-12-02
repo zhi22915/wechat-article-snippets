@@ -1,0 +1,6 @@
+[ ] 大量小写入包了 BufWriter，容量按记录尺寸选过
+[ ] 收尾 flush 加 into_inner，接住了 Result
+[ ] 需要持久化时补 sync_data 或 sync_all
+[ ] 用 write_all，没拿 write 的返回值当完整写入
+[ ] 缩小文件后显式 seek 到起点
+[ ] 缩小或预分配用了正确的手段，set_len 只改长度

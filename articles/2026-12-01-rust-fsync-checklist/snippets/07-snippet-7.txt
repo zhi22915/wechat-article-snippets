@@ -1,0 +1,22 @@
+文件是 0 字节或内容缺尾
+  ├─ 用了 BufWriter 且靠 Drop 收尾？ → 改 flush 加 into_inner
+  ├─ 原地 File::create 截断？       → 改原子写四步
+  └─ 磁盘满或配额超限？             → 查 StorageFull / QuotaExceeded，Drop 会吞掉
+
+内容在但文件名消失或退回旧版本
+  ├─ rename 后没 sync 目录？        → 补父目录 sync_all
+  └─ 临时文件放到别的挂载点？       → 查 CrossesDevices，改同目录
+
+数据写进去了，断电后仍丢
+  ├─ 只 flush 没 sync？             → 补 sync_data
+  ├─ Linux 上依赖设备缓存？         → 确认硬件有掉电保护或改 sync_all
+  └─ 用了 relaxed 档且单节点？     → 回 strict
+
+异步接口 P99 突然飙升，磁盘不忙
+  ├─ 阻塞池排队？                   → 看在队任务数，加 Semaphore
+  ├─ 每次请求都 sync_all？          → 攒批或组提交
+  └─ 自己包了 spawn_blocking？      → 换回 tokio::fs 的 sync_all
+
+迁移后掉电行为与预期不符
+  ├─ 从 MinIO 来，用了 strict？     → 先用 file-sync 对齐
+  └─ 从 RustFS strict 去 MinIO？    → 目录项保证收窄，验证 heal 流程

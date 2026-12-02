@@ -1,0 +1,7 @@
+hotpath-alloc = [
+    "hotpath",
+    "hotpath/hotpath-alloc",
+    "rustfs-audit/hotpath-alloc",
+    "rustfs-common/hotpath-alloc",
+    ...
+]

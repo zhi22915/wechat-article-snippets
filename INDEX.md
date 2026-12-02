@@ -1,0 +1,24 @@
+# 收录总表
+
+本仓库收录微信公众号技术文章里的代码块，按出处归档。当前条目全部来自公众号「Rust 实战学习」的原创技术文章，截至收录时仍在草稿箱，`url` 待发布后补齐（`link_status: draft`）。
+
+| 发布日期 | 条目 | 标题 | 语言 | 代码块 |
+| --- | --- | --- | --- | --- |
+| 2026-11-24 | [articles/2026-11-24-memory-backpressure](articles/2026-11-24-memory-backpressure/README.md) | Rust 服务的内存天花板：三种背压方案与两个隐藏陷阱 | bash, rust, text | 9 |
+| 2026-11-27 | [articles/2026-11-27-rustfs-mimalloc-integration](articles/2026-11-27-rustfs-mimalloc-integration/README.md) | RustFS 如何把 mimalloc V3 装进对象存储：一份源码级集成拆解 | rust, toml | 13 |
+| 2026-11-27 | [articles/2026-11-27-rustfs-mimalloc-performance](articles/2026-11-27-rustfs-mimalloc-performance/README.md) | rustfs-mimalloc 的性能工具箱：从快速路径到内存归还的完整玩法 | rust, text, toml | 19 |
+| 2026-11-27 | [articles/2026-11-27-rustfs-mimalloc-pitfalls](articles/2026-11-27-rustfs-mimalloc-pitfalls/README.md) | mimalloc V3 迁移踩坑实录：从 option 设置到内存归还的五个暗雷 | bash, rust, toml | 6 |
+| 2026-11-28 | [articles/2026-11-28-rust-1-100-1-analysis](articles/2026-11-28-rust-1-100-1-analysis/README.md) | Rust 1.100.1 发布：一个补丁背后的类型推断事故 | bash, rust | 4 |
+| 2026-11-28 | [articles/2026-11-28-rustfs-fsync-guide](articles/2026-11-28-rustfs-fsync-guide/README.md) | RustFS 里的 fsync 与 fdatasync，一份被写进源码的持久化实战指南 | bash, rust | 11 |
+| 2026-11-29 | [articles/2026-11-29-minio-vs-rustfs-fsync](articles/2026-11-29-minio-vs-rustfs-fsync/README.md) | MinIO 与 RustFS 的 fsync 对照，两种持久化哲学的分野 | go, rust | 9 |
+| 2026-11-29 | [articles/2026-11-29-rust-fsync-best-practices](articles/2026-11-29-rust-fsync-best-practices/README.md) | Rust 里的 fsync 与 fdatasync，从标准库源码讲到落地实践 | rust | 11 |
+| 2026-12-01 | [articles/2026-12-01-rust-async-fsync-backpressure](articles/2026-12-01-rust-async-fsync-backpressure/README.md) | Rust 异步落盘与背压，tokio 阻塞池的容量账 | rust, text | 16 |
+| 2026-12-01 | [articles/2026-12-01-rust-crash-consistency-template](articles/2026-12-01-rust-crash-consistency-template/README.md) | Rust 崩溃一致性工程模板，一份能抄进项目的原子写 | rust, text | 8 |
+| 2026-12-01 | [articles/2026-12-01-rust-fsync-checklist](articles/2026-12-01-rust-fsync-checklist/README.md) | fsync 系列收官，一份能贴在工位上的 Rust 持久化清单 | bash, text | 7 |
+| 2026-12-01 | [articles/2026-12-01-rust-io-buffering-prealloc](articles/2026-12-01-rust-io-buffering-prealloc/README.md) | Rust 文件 IO 缓冲与预分配，从 BufWriter 到 fallocate | rust, text | 12 |
+
+合计 12 个条目，125 个代码块。
+
+## 配套工具脚本
+
+文章生产流程的辅助脚本（Markdown 转微信 HTML、结构校验、批量推送等）放在 [tools/](tools/README.md)。本地绝对路径已脱敏为环境变量占位符，凭证不入库。

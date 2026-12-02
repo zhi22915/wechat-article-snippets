@@ -1,0 +1,7 @@
+[ ] 临时文件与目标在同一目录，避免 CrossesDevices
+[ ] create_new(true) 加唯一名字，没有固定 .tmp
+[ ] 顺序为写数据、sync_data、rename、sync_all 目录
+[ ] 四步全部显式调用，不依赖 Drop
+[ ] 按 ErrorKind 分类，只对 Interrupted / WouldBlock / AlreadyExists 重试
+[ ] 启动时清理陈旧临时文件，带年龄阈值
+[ ] 并发读写测过中间态不变量

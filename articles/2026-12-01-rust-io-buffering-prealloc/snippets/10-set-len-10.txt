@@ -1,0 +1,3 @@
+The file's cursor isn't changed. In particular, if the cursor was at the
+end and the file is shrunk using this operation, the cursor will now be
+past the end.

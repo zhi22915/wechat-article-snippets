@@ -1,0 +1,1 @@
+MiMalloc::stats_reset();

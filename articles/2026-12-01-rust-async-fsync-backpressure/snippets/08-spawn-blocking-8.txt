@@ -1,0 +1,2 @@
+You can use shutdown_timeout to stop waiting for them after a certain
+timeout. Be aware that this will still not cancel the tasks.

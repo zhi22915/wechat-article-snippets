@@ -1,0 +1,6 @@
+NotFound, PermissionDenied, AlreadyExists, WouldBlock,
+InvalidInput, InvalidData, TimedOut, WriteZero, StorageFull,
+NotSeekable, QuotaExceeded, FileTooLarge, ResourceBusy,
+Deadlock, CrossesDevices, TooManyLinks, InvalidFilename,
+ArgumentListTooLong, Interrupted, Unsupported, UnexpectedEof,
+OutOfMemory, InProgress, Other

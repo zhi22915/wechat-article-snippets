@@ -1,0 +1,7 @@
+[ ] max_blocking_threads 按磁盘能力调过，没留默认 512
+[ ] 用 tokio::fs::File 的 sync_all，它内部先 complete_inflight
+[ ] 进阻塞池的路径都有 Semaphore 限流
+[ ] 请求尺寸差异大时加了字节预算
+[ ] 常驻 worker 用 thread::spawn，长期任务不占池子
+[ ] 优雅关闭显式设了 shutdown_timeout
+[ ] 监控接了排队数、Semaphore 等待时长、sync 耗时

@@ -1,0 +1,4 @@
+只 write_all 不 flush          数据卡在 L1，BufWriter::Drop 还会吞错
+只 flush 不 sync_data          数据卡在 L2，断电即丢
+sync 了文件没 sync 目录        内容在，名字可能回滚
+以为 sync_data 刷了设备缓存    macOS 才是 F_FULLFSYNC，Linux 不是

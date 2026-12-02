@@ -1,0 +1,4 @@
+Be aware that tasks spawned using spawn_blocking cannot be aborted
+because they are not async. If you call abort on a spawn_blocking task,
+then this will not have any effect, and the task will continue running
+normally.

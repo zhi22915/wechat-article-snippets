@@ -1,0 +1,3 @@
+The write method will attempt to write some data into the object,
+returning how many bytes were successfully written.
+It is not considered an error if the entire buffer could not be written.

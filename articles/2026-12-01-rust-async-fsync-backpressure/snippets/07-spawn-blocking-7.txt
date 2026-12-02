@@ -1,0 +1,4 @@
+When you shut down the executor, it will attempt to abort all tasks
+including spawn_blocking tasks. However, spawn_blocking tasks cannot be
+aborted once they start running, which means that runtime shutdown will
+wait indefinitely for all started spawn_blocking to finish running.

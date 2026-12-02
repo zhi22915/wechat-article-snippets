@@ -1,0 +1,2 @@
+Use spawn_blocking for short-lived blocking operations
+Use dedicated threads for long-lived or persistent blocking workloads

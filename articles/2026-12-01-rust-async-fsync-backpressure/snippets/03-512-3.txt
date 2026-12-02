@@ -1,0 +1,4 @@
+The thread limit is very large by default, because spawn_blocking is
+often used for various kinds of IO operations that cannot be performed
+asynchronously. When you run CPU-bound code using spawn_blocking, you
+should keep this large upper limit in mind.
