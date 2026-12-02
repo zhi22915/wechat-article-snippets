@@ -1,0 +1,11 @@
+[package]
+name = "rust-io-examples"
+version = "0.1.0"
+edition = "2021"
+description = "Rust 文件 IO 最佳实践四篇系列的可运行示例代码"
+
+[dependencies]
+libc = "0.2"
+tokio = { version = "1", features = ["rt-multi-thread", "fs", "io-util", "sync", "macros", "time"] }
+
+[workspace]

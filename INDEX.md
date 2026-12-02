@@ -19,6 +19,10 @@
 
 合计 12 个条目，125 个代码块。
 
+## 可运行示例代码
+
+[articles/](articles/) 里的代码是按原文形态收录的片段，部分带 `// ...` 省略或直接摘自标准库，不能直接编译。[runnable-io-examples/](runnable-io-examples/README.md) 把文件 IO 四篇系列的片段补全成一个完整的 Cargo 工程：公共组件放 `src/lib.rs`，10 个演示各成 example，`cargo run --example <名字>` 即可运行，全部经过 Rust 1.100 实机编译与运行验证。README 里附了示例与原文小节的对照表，以及补全时修正的原文问题（`io::Error::OTHER` 不存在、重复 acquire 死锁等）。
+
 ## 配套工具脚本
 
 文章生产流程的辅助脚本（Markdown 转微信 HTML、结构校验、批量推送等）放在 [tools/](tools/README.md)。本地绝对路径已脱敏为环境变量占位符，凭证不入库。
