@@ -17,11 +17,13 @@
 | 2026-12-01 | [articles/2026-12-01-rust-fsync-checklist](articles/2026-12-01-rust-fsync-checklist/README.md) | fsync 系列收官，一份能贴在工位上的 Rust 持久化清单 | bash, text | 7 |
 | 2026-12-01 | [articles/2026-12-01-rust-io-buffering-prealloc](articles/2026-12-01-rust-io-buffering-prealloc/README.md) | Rust 文件 IO 缓冲与预分配，从 BufWriter 到 fallocate | rust, text | 12 |
 
-合计 12 个条目，125 个代码块。
+| 2026-12-03 | [articles/2026-12-03-semaphore-double-acquire](articles/2026-12-03-semaphore-double-acquire/README.md) | 40 个任务全卡住，我把 Semaphore 上了两道锁 | rust | 5 |
+
+合计 13 个条目，130 个代码块。
 
 ## 可运行示例代码
 
-[articles/](articles/) 里的代码是按原文形态收录的片段，部分带 `// ...` 省略或直接摘自标准库，不能直接编译。[runnable-io-examples/](runnable-io-examples/README.md) 把文件 IO 四篇系列的片段补全成一个完整的 Cargo 工程：公共组件放 `src/lib.rs`，10 个演示各成 example，`cargo run --example <名字>` 即可运行，全部经过 Rust 1.100 实机编译与运行验证。README 里附了示例与原文小节的对照表，以及补全时修正的原文问题（`io::Error::OTHER` 不存在、重复 acquire 死锁等）。
+[articles/](articles/) 里的代码是按原文形态收录的片段，部分带 `// ...` 省略或直接摘自标准库，不能直接编译。[runnable-io-examples/](runnable-io-examples/README.md) 把文件 IO 四篇系列的片段补全成一个完整的 Cargo 工程：公共组件放 `src/lib.rs`，11 个演示各成 example，`cargo run --example <名字>` 即可运行，全部经过 Rust 1.100 实机编译与运行验证。README 里附了示例与原文小节的对照表，以及补全时修正的原文问题（`io::Error::OTHER` 不存在、重复 acquire 死锁等）。其中 `11_semaphore_self_deadlock` 用超时保护完整复现了双层 acquire 的自死锁，不会让进程真的挂起。
 
 ## 配套工具脚本
 
