@@ -32,7 +32,8 @@ rust-io-examples/
     ├── 08_write_queue.rs            # 第二篇：写队列攒批
     ├── 09_atomic_write.rs           # 第三篇：原子写 + 并发不变量
     ├── 10_fault_injection.rs        # 第三篇：故障注入
-    └── 11_semaphore_self_deadlock.rs # 番外：双层 acquire 自死锁复现
+    ├── 11_semaphore_self_deadlock.rs # 番外：双层 acquire 自死锁复现
+    └── 12_barrier_deadlock.rs        # 番外：同步栅栏死锁复现
 ```
 
 第四篇《fsync 系列收官清单》主要是表格、清单和排障树，没有独立算法代码，其要点已分散落在上面三个系列的示例与断言里。
@@ -50,8 +51,9 @@ rust-io-examples/
 | 07 | 异步落盘与背压·五（第二层） | `BudgetLimiter` 片段 | 峰值在途字节不超过预算，大请求占更多 permit |
 | 08 | 异步落盘与背压·五（第三层） | `WriteReq` + `start_writer` 片段 | 20 个请求经 oneshot 全部确认，独立 worker 线程处理完退出 |
 | 09 | 崩溃一致性·二、六 | `atomic_write` 完整模板 + 测试伪代码 | 8 万次并发读，中间态 0 次，四步提交不变量成立 |
-| 11 | 番外·双层 acquire 死锁 | 文章片段 + 讲解 | 1/4 permit 死锁复现成功，40 任务正确写法峰值并发 4 |
 | 10 | 崩溃一致性·六 | 故障注入文字描述 | 三个崩溃点重启后都是完整旧版或新版，残留 .tmp 被清理 |
+| 11 | 番外·双层 acquire 死锁 | 文章片段 + 讲解 | 1/4 permit 死锁复现成功，40 任务正确写法峰值并发 4 |
+| 12 | 番外·同步栅栏死锁 | 文章片段 + 讲解 | 数量不符/持牌等栅栏/代际错位三场景复现，正确写法 leader 数 1 |
 
 ## 补全时修正的原文问题
 
