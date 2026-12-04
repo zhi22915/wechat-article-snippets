@@ -33,7 +33,8 @@ rust-io-examples/
     ├── 09_atomic_write.rs           # 第三篇：原子写 + 并发不变量
     ├── 10_fault_injection.rs        # 第三篇：故障注入
     ├── 11_semaphore_self_deadlock.rs # 番外：双层 acquire 自死锁复现
-    └── 12_barrier_deadlock.rs        # 番外：同步栅栏死锁复现
+    ├── 12_barrier_deadlock.rs        # 番外：同步栅栏死锁复现
+    └── 13_barrier_concurrent_patterns.rs # 番外：Barrier 正确并发写法
 ```
 
 第四篇《fsync 系列收官清单》主要是表格、清单和排障树，没有独立算法代码，其要点已分散落在上面三个系列的示例与断言里。
@@ -54,6 +55,7 @@ rust-io-examples/
 | 10 | 崩溃一致性·六 | 故障注入文字描述 | 三个崩溃点重启后都是完整旧版或新版，残留 .tmp 被清理 |
 | 11 | 番外·双层 acquire 死锁 | 文章片段 + 讲解 | 1/4 permit 死锁复现成功，40 任务正确写法峰值并发 4 |
 | 12 | 番外·同步栅栏死锁 | 文章片段 + 讲解 | 数量不符/持牌等栅栏/代际错位三场景复现，正确写法 leader 数 1 |
+| 13 | 番外·Barrier 并发写法 | 文章片段 + 讲解 | 单一变量 n / leader 收尾 1 次 / 3 代每代 leader 1 / 超时捕获死锁 |
 
 ## 补全时修正的原文问题
 
