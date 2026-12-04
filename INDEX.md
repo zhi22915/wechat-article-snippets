@@ -23,11 +23,13 @@
 
 | 2026-12-04 | [articles/2026-12-04-barrier-concurrent-patterns](articles/2026-12-04-barrier-concurrent-patterns/README.md) | 栅栏用对了长什么样，四种并发写法拆解 | rust | 4 |
 
-合计 15 个条目，138 个代码块。
+| 2026-12-04 | [articles/2026-12-04-sync-deadlock-comparison](articles/2026-12-04-sync-deadlock-comparison/README.md) | 两篇死锁一篇正确写法，三篇合一完整对照 | rust | 7 |
+
+合计 16 个条目，145 个代码块。
 
 ## 可运行示例代码
 
-[articles/](articles/) 里的代码是按原文形态收录的片段，部分带 `// ...` 省略或直接摘自标准库，不能直接编译。[runnable-io-examples/](runnable-io-examples/README.md) 把文件 IO 四篇系列的片段补全成一个完整的 Cargo 工程：公共组件放 `src/lib.rs`，13 个演示各成 example，`cargo run --example <名字>` 即可运行，全部经过 Rust 1.100 实机编译与运行验证。README 里附了示例与原文小节的对照表，以及补全时修正的原文问题（`io::Error::OTHER` 不存在、重复 acquire 死锁等）。其中 `11_semaphore_self_deadlock` 用超时保护完整复现了双层 acquire 的自死锁，`12_barrier_deadlock` 复现了同步栅栏的参与方不符、持牌等栅栏、代际错位三种死锁，`13_barrier_concurrent_patterns` 则演示正确写法（单一变量驱动 n、leader 一次性收尾、多轮按代对齐、wait 套超时），三者都不会让进程真的挂起。
+[articles/](articles/) 里的代码是按原文形态收录的片段，部分带 `// ...` 省略或直接摘自标准库，不能直接编译。[runnable-io-examples/](runnable-io-examples/README.md) 把文件 IO 四篇系列的片段补全成一个完整的 Cargo 工程：公共组件放 `src/lib.rs`，14 个演示各成 example，`cargo run --example <名字>` 即可运行，全部经过 Rust 1.100 实机编译与运行验证。README 里附了示例与原文小节的对照表，以及补全时修正的原文问题（`io::Error::OTHER` 不存在、重复 acquire 死锁等）。其中 `11_semaphore_self_deadlock` 用超时保护完整复现了双层 acquire 的自死锁，`12_barrier_deadlock` 复现了同步栅栏的参与方不符、持牌等栅栏、代际错位三种死锁，`13_barrier_concurrent_patterns` 演示正确写法（单一变量驱动 n、leader 一次性收尾、多轮按代对齐、wait 套超时），`14_sync_comparison` 把三种形态跑在同一个进程里并输出并排对照，都不会让进程真的挂起。
 
 ## 配套工具脚本
 
