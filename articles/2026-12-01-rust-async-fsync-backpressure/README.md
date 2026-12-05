@@ -2,8 +2,8 @@
 title: "Rust 异步落盘与背压，tokio 阻塞池的容量账"
 account: Rust 实战学习
 author: Rust 实战学习
-url: ""
-link_status: draft
+url: "https://mp.weixin.qq.com/s/K5YaPA6csZ3Bm1n_YjXWPg"
+link_status: published
 draft_media_id: wS5nJk4dlcYQ2QZBv8V21g6TLBEHkQ80RvrsDlPKibMt8VS1Knj9tXXje1dhdx4-
 push_title: "P99 从 20 毫秒涨到 4 秒，tokio 阻塞池的容量账"
 published_at: 2026-12-01

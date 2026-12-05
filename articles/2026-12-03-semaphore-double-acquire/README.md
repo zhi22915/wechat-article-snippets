@@ -2,8 +2,8 @@
 title: "40 个任务全卡住，我把 Semaphore 上了两道锁"
 account: Rust 实战学习
 author: Rust 实战学习
-url: ""
-link_status: draft
+url: "https://mp.weixin.qq.com/s/k9zLAswaYpxUmCnBjggIRw"
+link_status: published
 draft_media_id: wS5nJk4dlcYQ2QZBv8V21m-EwvL_Hd2XwlF2pG1C7d4q-GIMtXtlF9Q4c29d2aP1
 push_title: "40 个任务全卡住，我把 Semaphore 上了两道锁"
 published_at: 2026-12-03
@@ -18,7 +18,7 @@ license_note: 原文未声明许可；代码为公众号原创，收录仅作技
 
 # 40 个任务全卡住，我把 Semaphore 上了两道锁
 
-> 出处：微信公众号「Rust 实战学习」。状态：截至收录时仍在草稿箱，尚无正式链接。
+> 出处：微信公众号「Rust 实战学习」。正式发布链接：[Rust 40 个任务全卡住，我把 Semaphore 上了两道锁](https://mp.weixin.qq.com/s/k9zLAswaYpxUmCnBjggIRw)。
 > 草稿 media_id：`wS5nJk4dlcYQ2QZBv8V21m-EwvL_Hd2XwlF2pG1C7d4q-GIMtXtlF9Q4c29d2aP1`。
 
 ## 代码块清单

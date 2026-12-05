@@ -2,8 +2,8 @@
 title: "RustFS 里的 fsync 与 fdatasync，一份被写进源码的持久化实战指南"
 account: Rust 实战学习
 author: Rust 实战学习
-url: ""
-link_status: draft
+url: "https://mp.weixin.qq.com/s/ORqY8rPXvI8bAhGNMMq0qw"
+link_status: published
 draft_media_id: Axz7oK7Ps88dKtS7yaXR4ROefzB1DXVQ7yS9uXr1O6WfsMNm3v-8t8P92pDLiTqG
 push_title: "RustFS 的 fsync 指南，五档取舍与组提交内幕"
 published_at: 2026-11-28

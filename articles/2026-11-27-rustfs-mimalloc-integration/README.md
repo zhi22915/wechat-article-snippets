@@ -2,8 +2,8 @@
 title: "RustFS 如何把 mimalloc V3 装进对象存储：一份源码级集成拆解"
 account: Rust 实战学习
 author: Rust 实战学习
-url: ""
-link_status: draft
+url: "https://mp.weixin.qq.com/s/Tia2FoSb8PYXLlsVOHwnxw"
+link_status: published
 draft_media_id: Axz7oK7Ps88dKtS7yaXR4YByIqg8lFVBaPov9_HszRv5X4ejq09DGf34VJsQKXxH
 push_title: "RustFS 把 mimalloc 装进对象存储的四个关键设计"
 published_at: 2026-11-27

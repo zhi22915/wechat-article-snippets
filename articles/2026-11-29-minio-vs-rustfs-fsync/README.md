@@ -2,8 +2,8 @@
 title: "MinIO 与 RustFS 的 fsync 对照，两种持久化哲学的分野"
 account: Rust 实战学习
 author: Rust 实战学习
-url: ""
-link_status: draft
+url: "https://mp.weixin.qq.com/s/hiBOdBKTfsN5QgwTHxlDhg"
+link_status: published
 draft_media_id: wS5nJk4dlcYQ2QZBv8V21sE0oNburvYq-0Crwg2lF5LJs7GblZXiAPrXGk7KEcc5
 push_title: "MinIO 默认不刷目录，RustFS 凭什么说更安全"
 published_at: 2026-11-29

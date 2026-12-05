@@ -2,8 +2,8 @@
 title: "Rust 服务的内存天花板：三种背压方案与两个隐藏陷阱"
 account: Rust 实战学习
 author: Rust 实战学习
-url: ""
-link_status: draft
+url: "https://mp.weixin.qq.com/s/H3Lob0-viBZ-fEjcZUvnzQ"
+link_status: published
 draft_media_id: Axz7oK7Ps88dKtS7yaXR4T44S5tvW4sjKt4cp53k5T6_NvrrERSTPNqfuFWSDFSB
 push_title: "90% 的 Rust 内存问题，都栽在这两个隐藏陷阱上"
 published_at: 2026-11-24

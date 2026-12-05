@@ -2,8 +2,8 @@
 title: "Rust 1.100.1 发布：一个补丁背后的类型推断事故"
 account: Rust 实战学习
 author: Rust 实战学习
-url: ""
-link_status: draft
+url: "https://mp.weixin.qq.com/s/xTeIj1aoNlXAyTKnSWaoyw"
+link_status: published
 draft_media_id: Axz7oK7Ps88dKtS7yaXR4bcfiWV9cPESNskeAiHHCDcclUOouqa1WIKvO2UcBGpx
 push_title: "Rust 1.100.1 发布，一个补丁背后的类型推断事故"
 published_at: 2026-11-28

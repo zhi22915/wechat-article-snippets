@@ -2,8 +2,8 @@
 title: "3 个任务等第 4 个人，Barrier 死锁拆解"
 account: Rust 实战学习
 author: Rust 实战学习
-url: ""
-link_status: draft
+url: "https://mp.weixin.qq.com/s/ZRfwCKqCLWQNmZ0QRKEYtQ"
+link_status: published
 draft_media_id: wS5nJk4dlcYQ2QZBv8V21kKdLc19awLwxICxi1kFB63GjeCQpqGBbdTSW24iUJwT
 push_title: "3 个任务等第 4 个人，Barrier 死锁拆解"
 published_at: 2026-12-03
@@ -19,7 +19,7 @@ license_note: 原文未声明许可；代码为公众号原创，收录仅作技
 
 # 3 个任务等第 4 个人，Barrier 死锁拆解
 
-> 出处：微信公众号「Rust 实战学习」。状态：截至收录时仍在草稿箱，尚无正式链接。
+> 出处：微信公众号「Rust 实战学习」。正式发布链接：[Tokio 3 个任务等第 4 个人，Barrier 死锁拆解](https://mp.weixin.qq.com/s/ZRfwCKqCLWQNmZ0QRKEYtQ)。
 > 草稿 media_id：`wS5nJk4dlcYQ2QZBv8V21kKdLc19awLwxICxi1kFB63GjeCQpqGBbdTSW24iUJwT`。
 
 ## 代码块清单

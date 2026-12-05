@@ -2,8 +2,8 @@
 title: "Rust 里的 fsync 与 fdatasync，从标准库源码讲到落地实践"
 account: Rust 实战学习
 author: Rust 实战学习
-url: ""
-link_status: draft
+url: "https://mp.weixin.qq.com/s/-Pph_tnxQjjIOuQvuFen0Q"
+link_status: published
 draft_media_id: wS5nJk4dlcYQ2QZBv8V21szH0BjR58-lUmCk85KAKAHntdFDeX6shLUbwBvXtrTO
 push_title: "write_all 成功数据却丢了，Rust 持久化避坑指南"
 published_at: 2026-11-29

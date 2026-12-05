@@ -2,8 +2,8 @@
 title: "Rust 文件 IO 缓冲与预分配，从 BufWriter 到 fallocate"
 account: Rust 实战学习
 author: Rust 实战学习
-url: ""
-link_status: draft
+url: "https://mp.weixin.qq.com/s/kuqwazns4scOYw-ZyeLcJg"
+link_status: published
 draft_media_id: wS5nJk4dlcYQ2QZBv8V21vbmyXxjUbfVBPQZ9M4YamqKJKBVAw4TRaDEPYU2xkQb
 push_title: "写 1 GiB 发了 1600 万次 write，Rust 缓冲该这么用"
 published_at: 2026-12-01

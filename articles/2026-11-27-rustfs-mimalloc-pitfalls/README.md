@@ -2,8 +2,8 @@
 title: "mimalloc V3 迁移踩坑实录：从 option 设置到内存归还的五个暗雷"
 account: Rust 实战学习
 author: Rust 实战学习
-url: ""
-link_status: draft
+url: "https://mp.weixin.qq.com/s/jDZxwlYFoRxw1jn1jYn39Q"
+link_status: published
 draft_media_id: Axz7oK7Ps88dKtS7yaXR4ZLemFiIXePvJxOvjBk_-cuXJ_eSuQzYBJVJGNiDBUoB
 push_title: "mimalloc V3 迁移避坑指南，五个暗雷逐个拆"
 published_at: 2026-11-27

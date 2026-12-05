@@ -2,8 +2,8 @@
 title: "Rust 崩溃一致性工程模板，一份能抄进项目的原子写"
 account: Rust 实战学习
 author: Rust 实战学习
-url: ""
-link_status: draft
+url: "https://mp.weixin.qq.com/s/5yZPZsoqlyM7wpFJ4tnTIQ"
+link_status: published
 draft_media_id: wS5nJk4dlcYQ2QZBv8V21rQ1YwXAd9qEj0-DAmGSnfqDF6qX1ezQqBBZiX4JXKrU
 push_title: "断电后配置变 0 字节，一份能抄的原子写模板"
 published_at: 2026-12-01

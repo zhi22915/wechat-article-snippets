@@ -2,8 +2,8 @@
 title: "rustfs-mimalloc 的性能工具箱：从快速路径到内存归还的完整玩法"
 account: Rust 实战学习
 author: Rust 实战学习
-url: ""
-link_status: draft
+url: "https://mp.weixin.qq.com/s/J2jGSAGrmx2xuxbh3NVPGw"
+link_status: published
 draft_media_id: Axz7oK7Ps88dKtS7yaXR4fOzLQIcifPFcRR4Rm6FGw4HKLPAfwoT4D8V_BvXtKP-
 push_title: "rustfs-mimalloc 性能工具箱，快速路径到内存归还"
 published_at: 2026-11-27

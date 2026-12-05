@@ -2,8 +2,8 @@
 title: "fsync 系列收官，一份能贴在工位上的 Rust 持久化清单"
 account: Rust 实战学习
 author: Rust 实战学习
-url: ""
-link_status: draft
+url: "https://mp.weixin.qq.com/s/Ky29PCmo84RONP6xRX0mLQ"
+link_status: published
 draft_media_id: wS5nJk4dlcYQ2QZBv8V21ptmU9ZgoTnqIlCnfNtU0kiftkqOzJVAtX4O5WCDDVLW
 push_title: "fsync 系列收官，一份能贴工位的 Rust 持久化清单"
 published_at: 2026-12-01
